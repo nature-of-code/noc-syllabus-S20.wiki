@@ -19,7 +19,7 @@ Using the random walker as a model, develop a program that experiments with moti
 Another way of thinking about the assignment is to apply the rules of motion to another medium of expression: sound, color, number, scale...
 * Walk through RGB or HSB space (as opposed to XYZ)
 * Walk through Pan, Amplitude, Pitch (as opposed to XYZ)
-* Plot an "orchestra" of instruments on an XY plane and move a melody through it like: [Rite of Spring](https://www.youtube.com/watch?v=lWotpIy0uTg) or [Bolero](https://www.youtube.com/watch?v=KK23BhEQVyU)
+* Plot an "orchestra" of instruments on an XY plane and move a melody through it like.
 * Create a constantly morphing creature shape using `createShape()` and `vertex()`. Play with how you change the number of vertices, anchor points.
 
 ## Instructions
@@ -35,8 +35,7 @@ Another way of thinking about the assignment is to apply the rules of motion to 
 ### Questions
 * I had difficulty figuring out the piece of example code. I posted it here — https://ibb.co/ZzgthZL I would really appreciate clarification in 'simple English', if possible.  -- Elena
 * The objects have similar behavior when using noise(), how can I manipulate that to have each move a little differently? -- Themis
-* Any quick ways to confine a walker within the canvas bounds without making a ton of case by case probabilities?
--- Zach
+* Any quick ways to confine a walker within the canvas bounds without making a ton of case by case probabilities? -- Zach
 
 ### Post your work
 * Elena Glazkova -- [A Very First Assignment](https://medium.com/@elenaglazkova/nature-of-code-a-very-first-pancake-assignment-a-random-walk-25de6b23dff0), [Code](https://github.com/eglazkova/NOC_Random_Walk_Vectors_Exercise)
