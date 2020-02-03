@@ -33,8 +33,8 @@ Another way of thinking about the assignment is to apply the rules of motion to 
 * Add a questions below!
 
 ### Questions
-* your question here -- your name
+* I had difficulty figuring out the piece of example code. I posted it here — https://ibb.co/ZzgthZL I would really appreciate clarification in 'simple English', if possible.  -- Elena
    * an answer will appear here
 
 ### Post your work
-* Name -- [blog](blog url), [code](code url)
+* Elena Glazkova -- [https://medium.com/@elenaglazkova/nature-of-code-a-very-first-pancake-assignment-a-random-walk-25de6b23dff0], [https://github.com/eglazkova/NOC_Random_Walk_Vectors_Exercise]
