@@ -37,4 +37,4 @@ Another way of thinking about the assignment is to apply the rules of motion to 
    * an answer will appear here
 
 ### Post your work
-* Elena Glazkova -- [https://medium.com/@elenaglazkova/nature-of-code-a-very-first-pancake-assignment-a-random-walk-25de6b23dff0], [https://github.com/eglazkova/NOC_Random_Walk_Vectors_Exercise]
+* Elena Glazkova -- [A Very First Assignment](https://medium.com/@elenaglazkova/nature-of-code-a-very-first-pancake-assignment-a-random-walk-25de6b23dff0), [Code](https://github.com/eglazkova/NOC_Random_Walk_Vectors_Exercise)
