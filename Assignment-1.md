@@ -34,8 +34,6 @@ Another way of thinking about the assignment is to apply the rules of motion to 
 
 ### Questions
 * I had difficulty figuring out the piece of example code. I posted it here — https://ibb.co/ZzgthZL I would really appreciate clarification in 'simple English', if possible.  -- Elena
-   * an answer will appear here
-
 * The objects have similar behavior when using noise(), how can I manipulate that to have each move a little differently? -- Themis
 
 ### Post your work
