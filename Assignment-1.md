@@ -43,4 +43,5 @@ Another way of thinking about the assignment is to apply the rules of motion to 
 * Zach Kobrinsky -- [Inaugural Post! Random Walker and Vectors!](https://zachariah-kobrinsky.squarespace.com/nature-of-code/2020/2/3/inaugural-post-random-walkers-and-vectors)
 * Siyuan Zan -- [Sketch](https://editor.p5js.org/sz2971/sketches/-9FO-bsY)
 * Fernando Gregório -- [Blog Post](https://fernandogregor.io/category/itp-classes/nature-of-code/), [Code](https://editor.p5js.org/fernandogregor-io/sketches/ciijyOT2)
+* Kevin Lee -- [Week 1](https://www.wawastudio.design/computational-media/2020/2/3/week-1), [Code](https://editor.p5js.org/kevinhb92/sketches/M8WL3StC)
 * Simone Salvo -- [Blog] (https://www.simonesalvo.com/itp-portfolio/2020/2/3/random-walk), [Code 1] (https://editor.p5js.org/simonesalvo/sketches/Zfw5ehLN), [Code 2] (https://editor.p5js.org/simonesalvo/sketches/M6KzH-gc)
