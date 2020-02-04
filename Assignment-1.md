@@ -47,3 +47,4 @@ Another way of thinking about the assignment is to apply the rules of motion to 
 * Simone Salvo -- [Blog](https://www.simonesalvo.com/itp-portfolio/2020/2/3/random-walk), [Code 1](https://editor.p5js.org/simonesalvo/sketches/Zfw5ehLN), [Code 2](https://editor.p5js.org/simonesalvo/sketches/M6KzH-gc)
 * Elizabeth Perez -- [Blogpost](https://brujatech.wordpress.com/2020/02/04/playing-with-random-walkers/), [Code](https://editor.p5js.org/blatinegra/sketches/zehWFNc9)
 * Christina Dacanay -- [Blog](http://www.cdacanay.com/itp-blog/2020/2/3/climbing-walkers), [Code](https://editor.p5js.org/cdacanay/sketches/yyb7sMVV)
+* Nikhil Kumar -- [Blog](https://nikhilkumar.media/blog/2020/2/3/random-walker-and-antimatter), [Code](https://editor.p5js.org/nkumar23/sketches/EnuFli82)
