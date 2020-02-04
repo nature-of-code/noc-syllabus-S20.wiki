@@ -35,9 +35,11 @@ Another way of thinking about the assignment is to apply the rules of motion to 
 ### Questions
 * I had difficulty figuring out the piece of example code. I posted it here — https://ibb.co/ZzgthZL I would really appreciate clarification in 'simple English', if possible.  -- Elena
 * The objects have similar behavior when using noise(), how can I manipulate that to have each move a little differently? -- Themis
+* What's the best way to create a Random Walk 3D visualization? Fernando
 
 ### Post your work
 * Elena Glazkova -- [A Very First Assignment](https://medium.com/@elenaglazkova/nature-of-code-a-very-first-pancake-assignment-a-random-walk-25de6b23dff0), [Code](https://github.com/eglazkova/NOC_Random_Walk_Vectors_Exercise)
 * Themis Garcia -- [Blog Post](https://medium.com/nature-of-code/assignment-the-random-walk-af41161d003d), [Web Editor](https://editor.p5js.org/themis/sketches/UqKjaeRd), [Code](https://github.com/themiscadiz/Nervous-Flies/tree/master/Assignment_week1_Themis_Garcia)
 * Zach Kobrinsky -- [Inaugural Post! Random Walker and Vectors!](https://zachariah-kobrinsky.squarespace.com/nature-of-code/2020/2/3/inaugural-post-random-walkers-and-vectors)
 * Siyuan Zan -- [Sketch](https://editor.p5js.org/sz2971/sketches/-9FO-bsY)
+* Fernando Gregório -- [Blog Post] (https://fernandogregor.io/2020/02/04/nature-of-code-random-walks/), [Code] (https://editor.p5js.org/fernandogregor-io/sketches/ciijyOT2)
