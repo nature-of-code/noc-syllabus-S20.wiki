@@ -52,3 +52,4 @@ Another way of thinking about the assignment is to apply the rules of motion to 
 * Abby Lee -- [Blog](https://abbylee321.wordpress.com/2020/02/04/nature-of-code-week-1/), [Code](https://editor.p5js.org/abbylee321/sketches/s_gmfcxW)
 * Bora Aydintug -- [blog post](https://github.com/aydintugbora/nature_of_code_assignments/wiki/Nature_of_Code_Assignment_1), [code](https://github.com/aydintugbora/nature_of_code_assignments/blob/master/landscape_example_midi_drawing)
 * Ruiqi Wang -- [blog post](https://ruiqi.design/NOC-Blog), [code](https://editor.p5js.org/rw1693/sketches/C7nV6rKq)
+* Vanessa Chesnut-- [blog post](https://wordpress.com/post/vanessachesnutitp.wordpress.com/1068), [code](https://editor.p5js.org/vyc222/sketches/5B63tmpl)
