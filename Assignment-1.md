@@ -49,3 +49,4 @@ Another way of thinking about the assignment is to apply the rules of motion to 
 * Christina Dacanay -- [Blog](http://www.cdacanay.com/itp-blog/2020/2/3/climbing-walkers), [Code](https://editor.p5js.org/cdacanay/sketches/yyb7sMVV)
 * Nikhil Kumar -- [Blog](https://nikhilkumar.media/blog/2020/2/3/random-walker-and-antimatter), [Code](https://editor.p5js.org/nkumar23/sketches/EnuFli82)
 * Jason Xu -- [Blogpost](https://wp.nyu.edu/jiaxinxu/2020/02/04/3d-random-walk/), [Code](https://editor.p5js.org/jiaxinxu/sketches/-xMUh-jF)
+* Abby Lee -- [Blog] (https://abbylee321.wordpress.com/2020/02/04/nature-of-code-week-1/), [Code] (https://editor.p5js.org/abbylee321/sketches/s_gmfcxW)
