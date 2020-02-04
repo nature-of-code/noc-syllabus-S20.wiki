@@ -39,4 +39,4 @@ Another way of thinking about the assignment is to apply the rules of motion to 
 ### Post your work
 * Elena Glazkova -- [A Very First Assignment](https://medium.com/@elenaglazkova/nature-of-code-a-very-first-pancake-assignment-a-random-walk-25de6b23dff0), [Code](https://github.com/eglazkova/NOC_Random_Walk_Vectors_Exercise)
 * Themis Garcia -- [Blog Post](https://medium.com/nature-of-code/assignment-the-random-walk-af41161d003d), [Web Editor](https://editor.p5js.org/themis/sketches/UqKjaeRd), [Code](https://github.com/themiscadiz/Nervous-Flies/tree/master/Assignment_week1_Themis_Garcia)
-* Zach Kobrinsky -- [Inaugural Post! Random Walker and Vectors!](https://zachariah-kobrinsky.squarespace.com/nature-of-code/)
+* Zach Kobrinsky -- [Inaugural Post! Random Walker and Vectors!](https://zachariah-kobrinsky.squarespace.com/nature-of-code/2020/2/3/inaugural-post-random-walkers-and-vectors)
