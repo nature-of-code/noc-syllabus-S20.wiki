@@ -12,7 +12,7 @@
 * Use the concept of forces to visualize some input (Could be data, literal example would be use wind data and translate to a wind force in p5 (see: [The Wind Map](http://hint.fm/wind/)), but feel free to think more abstractly.)
 
 ### Attraction and Repulsion
-* Build a sketch that has both "Particles" and "Attractors".  What if you make the Attractors invisible?  Can you create a pattern / design from the trails of objects moving around attractors?  See the [Metropop Denim project by Clayton Cubitt and Tom Carden](http://processing.org/exhibition/works/metropop/) for an example. I also [made this p5.js coding challenge video](https://thecodingtrain.com/CodingChallenges/056-attraction-repulsion.html) and corresponding [source code](https://editor.p5js.org/codingtrain/full/6WL2O4vq0) which you could use as a starting point.
+* Build a sketch that has both "Particles" and "Attractors".  What if you make the Attractors invisible?  Can you create a pattern / design from the trails of objects moving around attractors?  This [p5.js coding challenge attraction video](https://thecodingtrain.com/CodingChallenges/056-attraction-repulsion.html) and corresponding [source code](https://editor.p5js.org/codingtrain/full/6WL2O4vq0) offers starting point. For inspiration, take a look at [Emily Webster's ‘The Abscissa Cycle’ from Nature of Code 2012](http://emilywebster.com/abscissa/) and [Laws of Attraction by Wipawe from Nature of Code 2016](https://wipaweeeeee.github.io/creativeCoding/lawsOfAttraction/index.html).
 
 ### Cats
 * Model the [terminal velocity of a cat](http://www.radiolab.org/story/94843-taking-plunge/).
