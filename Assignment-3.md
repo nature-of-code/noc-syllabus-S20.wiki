@@ -6,7 +6,7 @@ For more inspiration, [read about the history of loops in art and cinema](https:
 
 ## Assignment:
 
-The idea for this week is to use trigonometric functions and/or oscillating motion in a code sketch. This is barely a constraint and you should feel free to design your own exercise or pick from below. Don't hestitate to sketch your idea out on paper first and document in a blog post.
+The idea for this week is to use trigonometric functions and/or oscillating motion in a code sketch. This is barely a constraint and you should feel free to design your own exercise or pick from below. Don't hesitate to sketch your idea out on paper first and document in a blog post.
 
 ### Oscillation
 * Design a creature with oscillating parts (legs, wings, antennae, etc.)  Consider tying the speed of oscillation to the speed of the creature's linear motion.  Can you make it appear that the creature's internal mechanics (oscillation) drive its locomotion? [Example solution](https://editor.p5js.org/natureofcode/sketches/Sk2k_J5IM).
