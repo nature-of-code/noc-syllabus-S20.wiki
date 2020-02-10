@@ -2,7 +2,7 @@ For all of the ideas below, consider making a GIF "loop" of your sketch. In othe
 
 ![Looping GiF](https://github.com/golanlevin/LoopTemplates/raw/master/nickname_processing_loop.gif)
 
-For more inspiration, [read about the history of loops in art and cinema](https://github.com/golanlevin/lectures/tree/master/lecture_loops). Check out the work of [Saskia Freeke](http://sasj.tumblr.com/), [beesandbombs](https://beesandbombs.tumblr.com/), and [Golan Levin's students](http://cmuems.com/2018/60212f/deliverables/2-due-9-14/gif-loop-gallery/).
+For more inspiration, [read about the history of loops in art and cinema](https://github.com/golanlevin/lectures/tree/master/lecture_loops). Check out the work of [Saskia Freeke](http://sasj.tumblr.com/), [beesandbombs](https://beesandbombs.tumblr.com/), [Etienne Jacob](https://necessary-disorder.tumblr.com/)and [Golan Levin's students](http://cmuems.com/2018/60212f/deliverables/2-due-9-14/gif-loop-gallery/).
 
 ## Assignment:
 
