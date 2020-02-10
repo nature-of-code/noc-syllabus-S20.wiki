@@ -23,7 +23,7 @@
 * Add a question below!
 
 ### Questions
-* How to change a vector's current direction?
+* How to change a vector's current direction? -Themis
 
 ### Post your work
 * Name -- [blog](blog url), [code](code url)
