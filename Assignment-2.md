@@ -23,8 +23,9 @@
 * Add a question below!
 
 ### Questions
-* question here!
+* How to change a vector's current direction?
 
 ### Post your work
 * Name -- [blog](blog url), [code](code url)
 * Christina -- Blog TK, [Code](https://editor.p5js.org/cdacanay/sketches/f6XzjT1h)
+* Themis -- [Blog](https://medium.com/nature-of-code/assignment-week-2-8b967da23b42), [Code](https://editor.p5js.org/themis/sketches/VVIaKIGl)
