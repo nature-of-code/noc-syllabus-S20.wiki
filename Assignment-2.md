@@ -30,3 +30,4 @@
 * Christina -- Blog TK, [Code](https://editor.p5js.org/cdacanay/sketches/f6XzjT1h)
 * Themis -- [Blog](https://medium.com/nature-of-code/assignment-week-2-8b967da23b42), [Code](https://editor.p5js.org/themis/sketches/VVIaKIGl)
 * Nikhil -- Blog coming, [Code](https://editor.p5js.org/nkumar23/sketches/CDSoSv22)
+* Elena -- [Blog](https://medium.com/@elenaglazkova/nature-of-code-vectors-forces-attractors-and-a-little-bit-of-repulsion-f0bd16b44a94), [Code](https://editor.p5js.org/eglazkova/sketches/fpGmhLbN), [Code](https://editor.p5js.org/eglazkova/sketches/N35VUU8u)
