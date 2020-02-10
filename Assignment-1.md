@@ -40,7 +40,7 @@ Another way of thinking about the assignment is to apply the rules of motion to 
 ### Post your work
 * Elena Glazkova -- [A Very First Assignment](https://medium.com/@elenaglazkova/nature-of-code-a-very-first-pancake-assignment-a-random-walk-25de6b23dff0), [Code](https://github.com/eglazkova/NOC_Random_Walk_Vectors_Exercise)
 * Themis Garcia -- [Blog Post](https://medium.com/nature-of-code/assignment-the-random-walk-af41161d003d), [Web Editor](https://editor.p5js.org/themis/sketches/UqKjaeRd), [Code](https://github.com/themiscadiz/Nervous-Flies/tree/master/Assignment_week1_Themis_Garcia)
-* Zach Kobrinsky -- [Inaugural Post! Random Walker and Vectors!](https://zachariah-kobrinsky.squarespace.com/nature-of-code/2020/2/3/inaugural-post-random-walkers-and-vectors)
+* Zach Kobrinsky -- [Inaugural Post! Random Walker and Vectors!](http://zachariahkobrinsky.com/nature-of-code/2020/2/3/inaugural-post-random-walkers-and-vectors), [Code](https://editor.p5js.org/Jaesar/sketches/DuaVZvqY)
 * Siyuan Zan -- [Sketch](https://editor.p5js.org/sz2971/sketches/-9FO-bsY)
 * Fernando Gregório -- [Blog Post](https://fernandogregor.io/category/itp-classes/nature-of-code/), [Code](https://editor.p5js.org/fernandogregor-io/sketches/ciijyOT2)
 * Kevin Lee -- [Week 1](https://www.wawastudio.design/computational-media/2020/2/3/week-1), [Code](https://editor.p5js.org/kevinhb92/sketches/M8WL3StC)
