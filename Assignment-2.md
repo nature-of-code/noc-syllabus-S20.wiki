@@ -34,3 +34,4 @@
 * Siyuan Zan --[blog](https://www.siyuanzan.com/week-2-1), [code](https://editor.p5js.org/sz2971/sketches/SENtsO3C)
 * Zach Kobrinsky -- [blog](http://zachariahkobrinsky.com/nature-of-code/2020/2/10/week-2-revisiting-vectors-with-force), [code](https://editor.p5js.org/Jaesar/sketches/bShKPM7O)
 * Elizabeth Perez --[Blog](https://brujatech.wordpress.com/2020/02/11/using-createvector-and-a-failed-attempt-at-forces/), [Code](https://editor.p5js.org/blatinegra/sketches/rm00bul_)
+* Abby Lee -- [Blog](https://abbylee321.wordpress.com/2020/02/11/noc-vectors-and-forces/), [Code](https://editor.p5js.org/abbylee321/sketches/ttKh4rOb)
