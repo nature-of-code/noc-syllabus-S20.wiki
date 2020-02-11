@@ -40,4 +40,4 @@
 * Jan -- [blog](http://www.jayspaper.com/blog/2020/2/11/noc-week2-vector-and-force), [code](https://editor.p5js.org/Jay_a_n/sketches/b0ySIPUx)
 * Vanessa -- [blog](working on it :)), [code](https://editor.p5js.org/vyc222/sketches/IzCQm1xCh)
 * Jason -- [blog](https://wp.nyu.edu/jiaxinxu/2020/02/11/week-2-random-walker-with-force/), [code](https://editor.p5js.org/jiaxinxu/sketches/riu0fwKi)
-* Ruixuan Li (sorry for late submitting) -- [blog](), [code](https://editor.p5js.org/sirhcnep/sketches/KMN3GTbD)
+* Ruixuan Li (sorry for late submitting😢) -- [blog](), [code](https://editor.p5js.org/sirhcnep/sketches/KMN3GTbD)
