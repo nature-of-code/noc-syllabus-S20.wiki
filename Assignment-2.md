@@ -38,3 +38,4 @@
 * Bora -- [blog](https://github.com/aydintugbora/nature_of_code_assignments/wiki/Nature_of_Code_Assignment_2),   [code_1](https://github.com/aydintugbora/nature_of_code_assignments/blob/master/phyllotaxis_vector), [code_2](https://github.com/aydintugbora/nature_of_code_assignments/blob/master/attraction_repulsion)
 * Ruiqi -- [blog](https://ruiqi.design/NOC-Blog),   [code](https://editor.p5js.org/rw1693/sketches/mmaRYg7Y)
 * Jan -- [blog](http://www.jayspaper.com/blog/2020/2/11/noc-week2-vector-and-force), [code](https://editor.p5js.org/Jay_a_n/sketches/b0ySIPUx)
+* Vanessa -- [blog](working on it :)), [code](https://editor.p5js.org/vyc222/sketches/IzCQm1xCh)
