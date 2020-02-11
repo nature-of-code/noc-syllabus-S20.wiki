@@ -35,3 +35,4 @@
 * Zach Kobrinsky -- [blog](http://zachariahkobrinsky.com/nature-of-code/2020/2/10/week-2-revisiting-vectors-with-force), [code](https://editor.p5js.org/Jaesar/sketches/bShKPM7O)
 * Elizabeth Perez --[Blog](https://brujatech.wordpress.com/2020/02/11/using-createvector-and-a-failed-attempt-at-forces/), [Code](https://editor.p5js.org/blatinegra/sketches/rm00bul_)
 * Abby Lee -- [Blog](https://abbylee321.wordpress.com/2020/02/11/noc-vectors-and-forces/), [Code](https://editor.p5js.org/abbylee321/sketches/ttKh4rOb)
+* Bora -- [Blog](https://github.com/aydintugbora/nature_of_code_assignments/wiki/Nature_of_Code_Assignment_2),[Code1](https://github.com/aydintugbora/nature_of_code_assignments/blob/master/phyllotaxis_vector),[Code2](https://github.com/aydintugbora/nature_of_code_assignments/blob/master/attraction_repulsion)
