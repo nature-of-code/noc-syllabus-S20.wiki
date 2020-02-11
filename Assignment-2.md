@@ -32,3 +32,4 @@
 * Nikhil -- Blog coming, [Code](https://editor.p5js.org/nkumar23/sketches/CDSoSv22)
 * Elena -- [Blog](https://medium.com/@elenaglazkova/nature-of-code-vectors-forces-attractors-and-a-little-bit-of-repulsion-f0bd16b44a94), [Code](https://editor.p5js.org/eglazkova/sketches/fpGmhLbN), [Code](https://editor.p5js.org/eglazkova/sketches/N35VUU8u)
 * Siyuan Zan --[blog](https://www.siyuanzan.com/week-2-1), [code](https://editor.p5js.org/sz2971/sketches/SENtsO3C)
+* Zach Kobrinsky -- [blog](http://zachariahkobrinsky.com/nature-of-code/2020/2/10/week-2-revisiting-vectors-with-force), [code](https://editor.p5js.org/Jaesar/sketches/bShKPM7O)
