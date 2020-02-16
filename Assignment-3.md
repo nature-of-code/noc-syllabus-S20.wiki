@@ -40,7 +40,7 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 
 ### Directions
 * Document your work on the web with a blog post link below.  
-* Try to post by 10am the day of class if at all possible.
+* Try to post by 5pm the day before class if at all possible.
 * Add a question below!
 
 ### Questions
