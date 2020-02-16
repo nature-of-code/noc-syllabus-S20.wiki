@@ -45,6 +45,7 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 
 ### Questions
 * your question, your name
+* What's the difference between "PVector.sub(mouse, location);" and "mouse.sub(location);", bora
 
 ### Post your work
 * Name -- [blog](blog url), [code](code url)
