@@ -50,4 +50,5 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 ### Post your work
 * Themis Garcia -- [blog](https://medium.com/nature-of-code/assignment-3-noc-58861fdcdee1), [code](https://editor.p5js.org/themis/sketches/S8QBcZw2)
 * Elena Glazkova -- [blog](https://medium.com/@elenaglazkova/nature-of-code-trigonometry-and-a-lot-of-sparkles-for-the-presidents-day-2d2a91316e1f), [code](https://editor.p5js.org/eglazkova/sketches/H5WiiSm3), [code](https://editor.p5js.org/eglazkova/sketches/5ddlYDsa), [code](https://editor.p5js.org/eglazkova/sketches/YUKumWF8)
+* Abby Lee -- [blog](https://abbylee321.wordpress.com/2020/02/17/nature-of-code_week-3/), [code](https://editor.p5js.org/abbylee321/sketches/H71NH0oP)
 * Name -- [blog](blog url), [code](code url)
