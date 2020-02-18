@@ -59,4 +59,4 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 * Name -- [blog](blog url), [code](code url)
 * Ruixuan Li -- [blog](), [code](https://editor.p5js.org/sirhcnep/sketches/ZFueODE-)
 * Jason Xu -- [blog](https://wp.nyu.edu/jiaxinxu/2020/02/18/week-3-oscillation-using-trigonometry/), [code](https://editor.p5js.org/jiaxinxu/sketches/ZgRuKpTy)
-* Fernando -- [blog], [code](https://editor.p5js.org/fernandogregor-io/sketches/Jxntrf3B), [code2] (https://editor.p5js.org/fernandogregor-io/sketches/eI95td9D)
+* Fernando -- [blog](), [code](https://editor.p5js.org/fernandogregor-io/sketches/Jxntrf3B), [code2] (https://editor.p5js.org/fernandogregor-io/sketches/eI95td9D)
