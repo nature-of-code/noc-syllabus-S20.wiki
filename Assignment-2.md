@@ -42,4 +42,4 @@
 * Jason -- [blog](https://wp.nyu.edu/jiaxinxu/2020/02/11/week-2-random-walker-with-force/), [code](https://editor.p5js.org/jiaxinxu/sketches/riu0fwKi)
 * Ruixuan Li (sorry for late submitting😢) -- [blog](), [code](https://editor.p5js.org/sirhcnep/sketches/KMN3GTbD)
 * Tündi Szász (sorry for late submitting😢) -- [blog](http://www.tundiszasz.com/itp/category/Nature+of+Code), [code1](https://editor.p5js.org/tundiszasz/sketches/O_z0gDO7), [code2](https://editor.p5js.org/tundiszasz/sketches/euLzdN6a)
-* Kevin Lee (sorry for late submitting😢) -- [blog](www.wawastudio.design/computational-media/2020/2/17/hajz4hr48vfq1zcghrfioqag5jxc8i), [code](https://editor.p5js.org/kevinhb92/sketches/4PB50oBX)
+* Kevin Lee (sorry for late submitting😢) -- [blog](https://www.wawastudio.design/computational-media/2020/2/17/hajz4hr48vfq1zcghrfioqag5jxc8i), [code](https://editor.p5js.org/kevinhb92/sketches/4PB50oBX)
