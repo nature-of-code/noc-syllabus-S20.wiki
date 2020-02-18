@@ -57,3 +57,4 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 * Christina Dacanay -- [blog](http://cdacanay.com/itp-blog), [code](https://editor.p5js.org/cdacanay/sketches/3DoP4h7w)
 * Name -- [blog](blog url), [code](code url)
 * Ruixuan Li -- [blog](), [code](https://editor.p5js.org/sirhcnep/sketches/ZFueODE-)
+* Bora Aydintug -- [blog](https://github.com/aydintugbora/nature_of_code_assignments/wiki/Nature_of_Code_Assignment_3), [code](https://github.com/aydintugbora/nature_of_code_assignments/blob/master/attraction_repulsion_updated)
