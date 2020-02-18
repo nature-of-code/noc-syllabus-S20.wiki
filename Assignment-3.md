@@ -61,4 +61,4 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 * Jason Xu -- [blog](https://wp.nyu.edu/jiaxinxu/2020/02/18/week-3-oscillation-using-trigonometry/), [code](https://editor.p5js.org/jiaxinxu/sketches/ZgRuKpTy)
 * Fernando -- [blog](), [code](https://editor.p5js.org/fernandogregor-io/sketches/Jxntrf3B), [code](https://editor.p5js.org/fernandogregor-io/sketches/eI95td9D)
 * Ruiqi -- [blog](https://www.ruiqi.design/noc3), [code](https://editor.p5js.org/rw1693/sketches/fmSLw7pv)
-* Kevin Lee -- [blog](https://www.wawastudio.design/computational-media/2020/2/18/acceleration-amp-physics), [code](https://editor.p5js.org/kevinhb92/sketches/utncYrp9)
+* Kevin Lee -- [blog](https://www.wawastudio.design/computational-media/2020/2/18/acceleration-amp-physics), [code](https://editor.p5js.org/kevinhb92/sketches/utncYrp9), [code2](https://editor.p5js.org/kevinhb92/sketches/JtfA3e2f)
