@@ -55,5 +55,6 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 * Tündi Szász -- [blog](http://www.tundiszasz.com/itp/category/Nature+of+Code), [code](https://editor.p5js.org/tundiszasz/sketches/Wx4V0gQy)
 * Siyuan Zan -- [blog](https://www.siyuanzan.com/week-3-1), [code](https://editor.p5js.org/sz2971/sketches/9Dpuo5HO)
 * Christina Dacanay -- [blog](http://cdacanay.com/itp-blog), [code](https://editor.p5js.org/cdacanay/sketches/3DoP4h7w)
+* Elizabeth Perez -- [Blog](https://wordpress.com/block-editor/post/brujatech.wordpress.com/717), [Code](https://editor.p5js.org/blatinegra/sketches/4X8r6MuP), [Code](https://editor.p5js.org/blatinegra/sketches/Y6Jb5JbA)
 * Name -- [blog](blog url), [code](code url)
 * Ruixuan Li -- [blog](), [code](https://editor.p5js.org/sirhcnep/sketches/ZFueODE-)
