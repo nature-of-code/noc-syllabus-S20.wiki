@@ -11,7 +11,7 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 
 ### Directions
 * Document your work on the web with a blog post and link below.  
-* Try to post by 10am the day of class if at all possible.
+* Try to post by 6pm the day before class if at all possible.
 * Add a question below!
 
 ### Questions
