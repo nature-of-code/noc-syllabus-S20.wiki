@@ -56,3 +56,4 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 * Siyuan Zan -- [blog](https://www.siyuanzan.com/week-3-1), [code](https://editor.p5js.org/sz2971/sketches/zlYy5-7k)
 * Christina Dacanay -- [blog](http://cdacanay.com/itp-blog), [code](https://editor.p5js.org/cdacanay/sketches/3DoP4h7w)
 * Name -- [blog](blog url), [code](code url)
+* Ruixuan Li -- [blog](), [code](https://editor.p5js.org/sirhcnep/sketches/ZFueODE-)
