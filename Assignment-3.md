@@ -58,3 +58,5 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 * Elizabeth Perez -- [Blog](https://wordpress.com/block-editor/post/brujatech.wordpress.com/717), [Code](https://editor.p5js.org/blatinegra/sketches/4X8r6MuP), [Code](https://editor.p5js.org/blatinegra/sketches/Y6Jb5JbA)
 * Name -- [blog](blog url), [code](code url)
 * Ruixuan Li -- [blog](), [code](https://editor.p5js.org/sirhcnep/sketches/ZFueODE-)
+* Jason Xu -- [blog](https://wp.nyu.edu/jiaxinxu/2020/02/18/week-3-oscillation-using-trigonometry/), [code](https://editor.p5js.org/jiaxinxu/sketches/ZgRuKpTy)
+
