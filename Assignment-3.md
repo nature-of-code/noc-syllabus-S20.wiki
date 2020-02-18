@@ -54,4 +54,5 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 * Nikhil Kumar -- [Blog](https://nikhilkumar.media/blog/2020/2/17/fun-with-polar-roses), [code 1](https://editor.p5js.org/nkumar23/sketches/qAMGPui6), [code 2](https://editor.p5js.org/nkumar23/sketches/t6seWM6u)
 * Tündi Szász -- [blog](http://www.tundiszasz.com/itp/category/Nature+of+Code), [code](https://editor.p5js.org/tundiszasz/sketches/Wx4V0gQy)
 * Siyuan Zan -- [blog](https://www.siyuanzan.com/week-3-1), [code](https://editor.p5js.org/sz2971/sketches/zlYy5-7k)
+* * Christina Dacanay -- [code](https://editor.p5js.org/cdacanay/sketches/3DoP4h7w),[present mode](https://editor.p5js.org/cdacanay/present/3DoP4h7w)
 * Name -- [blog](blog url), [code](code url)
