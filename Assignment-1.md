@@ -54,5 +54,4 @@ Another way of thinking about the assignment is to apply the rules of motion to 
 * Ruiqi Wang -- [blog post](https://ruiqi.design/NOC-Blog), [code](https://editor.p5js.org/rw1693/sketches/C7nV6rKq)
 * Vanessa Chesnut-- [blog post](https://wordpress.com/post/vanessachesnutitp.wordpress.com/1068), [code](https://editor.p5js.org/vyc222/sketches/5B63tmpl)
 * Ruixuan Li (sorry for late submitting😢)-- [blog post](), [code](https://editor.p5js.org/sirhcnep/sketches/_JYA4SAQ)
-* Tundi Szasz (sorry for late submitting😢)-- [blog post](http://www.tundiszasz.com/itp/category/Nature+of+Code), [code](https://editor.p5js.org/tundiszasz/sketches/tHC2t4ZU)
-
+* Tündi Szász (sorry for late submitting😢)-- [blog post](http://www.tundiszasz.com/itp/category/Nature+of+Code), [code](https://editor.p5js.org/tundiszasz/sketches/tHC2t4ZU)
