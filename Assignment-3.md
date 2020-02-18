@@ -53,4 +53,5 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 * Abby Lee -- [blog](https://abbylee321.wordpress.com/2020/02/17/nature-of-code_week-3/), [code](https://editor.p5js.org/abbylee321/sketches/H71NH0oP)
 * Nikhil Kumar -- [Blog coming soon](blog url), [code 1](https://editor.p5js.org/nkumar23/sketches/qAMGPui6), [code 2](https://editor.p5js.org/nkumar23/sketches/t6seWM6u)
 * Tündi Szász -- [blog](http://www.tundiszasz.com/itp/category/Nature+of+Code), [code](https://editor.p5js.org/tundiszasz/sketches/PXX5z-Lr)
+* Siyuan Zan -- [blog](https://www.siyuanzan.com/week-3-1), [code](https://editor.p5js.org/sz2971/present/zlYy5-7k)
 * Name -- [blog](blog url), [code](code url)
