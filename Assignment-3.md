@@ -56,7 +56,7 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 * Siyuan Zan -- [blog](https://www.siyuanzan.com/week-3-1), [code](https://editor.p5js.org/sz2971/sketches/9Dpuo5HO)
 * Christina Dacanay -- [blog](http://cdacanay.com/itp-blog), [code](https://editor.p5js.org/cdacanay/sketches/3DoP4h7w)
 * Elizabeth Perez -- [Blog](https://wordpress.com/block-editor/post/brujatech.wordpress.com/717), [Code](https://editor.p5js.org/blatinegra/sketches/4X8r6MuP), [Code](https://editor.p5js.org/blatinegra/sketches/Y6Jb5JbA)
-* Jan -- [blog](is comimg),[code](https://editor.p5js.org/Jay_a_n/sketches/_xgvEnE_), [code](https://editor.p5js.org/Jay_a_n/sketches/3Tcg5bjA)
+* Jan -- [blog](https://jayspapers.squarespace.com/blog/2020/2/20/noc-week3-trigonometry-and-oscillation),[code](https://editor.p5js.org/Jay_a_n/sketches/_xgvEnE_), [code](https://editor.p5js.org/Jay_a_n/sketches/3Tcg5bjA)
 * Ruixuan Li -- [blog](), [code](https://editor.p5js.org/sirhcnep/sketches/ZFueODE-)
 * Jason Xu -- [blog](https://wp.nyu.edu/jiaxinxu/2020/02/18/week-3-oscillation-using-trigonometry/), [code](https://editor.p5js.org/jiaxinxu/sketches/ZgRuKpTy)
 * Fernando -- [blog](), [code](https://editor.p5js.org/fernandogregor-io/sketches/Jxntrf3B), [code](https://editor.p5js.org/fernandogregor-io/sketches/eI95td9D)
