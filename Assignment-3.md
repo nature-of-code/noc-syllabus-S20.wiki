@@ -62,5 +62,5 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 * Fernando -- [blog](), [code](https://editor.p5js.org/fernandogregor-io/sketches/Jxntrf3B), [code](https://editor.p5js.org/fernandogregor-io/sketches/eI95td9D)
 * Ruiqi -- [blog](https://www.ruiqi.design/noc3), [code](https://editor.p5js.org/rw1693/sketches/fmSLw7pv)
 * Kevin Lee -- [blog](https://www.wawastudio.design/computational-media/2020/2/18/acceleration-amp-physics), [code](https://editor.p5js.org/kevinhb92/sketches/utncYrp9), [code2](https://editor.p5js.org/kevinhb92/sketches/JtfA3e2f)
-* Zach Kobrinsky -- [code](https://editor.p5js.org/Jaesar/sketches/auJj_G5J), [code2](https://editor.p5js.org/Jaesar/sketches/81OKMQYI)
+* Zach Kobrinsky -- [blog](http://zachariahkobrinsky.com/nature-of-code/2020/2/23/week-3-exploring-forces), [code](https://editor.p5js.org/Jaesar/sketches/auJj_G5J), [code2](https://editor.p5js.org/Jaesar/sketches/81OKMQYI)
 * Bora -- [blog](https://github.com/aydintugbora/nature_of_code_assignments/wiki/Nature_of_Code_Assignment_3), [code](https://github.com/aydintugbora/nature_of_code_assignments/blob/master/attraction_repulsion_updated)
