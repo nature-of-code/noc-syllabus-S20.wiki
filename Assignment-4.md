@@ -24,5 +24,6 @@ I want to create two types of objects using a class and subclass. The class has 
 * Christina Dacanay -- [blog](http://www.cdacanay.com/itp-blog), [code](https://editor.p5js.org/cdacanay/sketches/wgWNXDwp)
 * Ruixuan Li -- [blog](), [code](https://editor.p5js.org/sirhcnep/sketches/tHJJ_eWU)
 * Fernando -- [blog](https://fernandogregor.io/2020/02/24/nature-of-code-particles-systems/), [code1](https://editor.p5js.org/fernandogregor-io/sketches/Bp-xRBHx), [code2](https://editor.p5js.org/fernandogregor-io/sketches/RZB1rCYy)
+* Tündi Szász -- [blog](http://www.tundiszasz.com/itp/category/Nature+of+Code), [code](https://editor.p5js.org/tundiszasz/sketches/NfqdSRiz)
 
 * Name -- [blog](blog url), [code](code url)
