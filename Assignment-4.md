@@ -23,6 +23,6 @@ I want to create two types of objects using a class and subclass. The class has 
 * Themis Garcia -- [blog](https://medium.com/nature-of-code/noc-week4-explorations-85abf421e9cf), [code](https://editor.p5js.org/themis/sketches/0CTyr9JX)
 * Christina Dacanay -- [blog](http://www.cdacanay.com/itp-blog), [code](https://editor.p5js.org/cdacanay/sketches/wgWNXDwp)
 * Ruixuan Li -- [blog](), [code](https://editor.p5js.org/sirhcnep/sketches/tHJJ_eWU)
-* Fernando -- [blog](https://fernandogregor.io/2020/02/24/nature-of-code-particles-systems/), [code1](https://editor.p5js.org/fernandogregor-io/sketches/RZB1rCYy), [code2](https://editor.p5js.org/fernandogregor-io/sketches/RZB1rCYy)
+* Fernando -- [blog](https://fernandogregor.io/2020/02/24/nature-of-code-particles-systems/), [code1](https://editor.p5js.org/fernandogregor-io/sketches/Bp-xRBHx), [code2](https://editor.p5js.org/fernandogregor-io/sketches/RZB1rCYy)
 
 * Name -- [blog](blog url), [code](code url)
