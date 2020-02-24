@@ -15,7 +15,10 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Add a question below!
 
 ### Questions
+I want to create two types of objects using a class and subclass. The class has the characteristic for circles, and the subclass the same one but as a square. I want to only affect the squares when a square is pressed and affect circles when a circle is pressed. However, I am not sure why I cannot manipulate the squares only, without attracting the circles. How to do that using inheritance? - Themis
+
 * questions!
 
 ### Post your work
+* Themis Garcia -- [blog](https://medium.com/nature-of-code/noc-week4-explorations-85abf421e9cf), [code](https://editor.p5js.org/themis/sketches/0CTyr9JX)
 * Name -- [blog](blog url), [code](code url)
