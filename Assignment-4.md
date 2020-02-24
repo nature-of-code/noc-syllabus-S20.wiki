@@ -22,4 +22,5 @@ I want to create two types of objects using a class and subclass. The class has 
 ### Post your work
 * Themis Garcia -- [blog](https://medium.com/nature-of-code/noc-week4-explorations-85abf421e9cf), [code](https://editor.p5js.org/themis/sketches/0CTyr9JX)
 * Christina Dacanay -- [blog](http://www.cdacanay.com/itp-blog), [code](https://editor.p5js.org/cdacanay/sketches/wgWNXDwp)
+* Ruixuan Li -- [blog](), [code](https://editor.p5js.org/sirhcnep/sketches/tHJJ_eWU)
 * Name -- [blog](blog url), [code](code url)
