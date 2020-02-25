@@ -27,4 +27,4 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Jason Xu -- [blog](https://wp.nyu.edu/jiaxinxu/2020/02/25/week-4-particle-effects/), [code](https://editor.p5js.org/jiaxinxu/sketches/riu0fwKi)
 * Nikhil Kumar -- [blog](https://nikhilkumar.media/blog/2020/2/24/particle-systems-work-in-progress),[code](https://editor.p5js.org/nkumar23/sketches/0ZCDcGUu)
 * Elena Glazkova -- [blog](https://medium.com/@elenaglazkova/nature-of-code-particle-systems-7d8fb7975c22), [original code](https://editor.p5js.org/eglazkova/sketches/C353QiG71), [new code 1](https://editor.p5js.org/eglazkova/sketches/eb8oTaXj), [new code 2](https://editor.p5js.org/eglazkova/sketches/3ArCwha7)
-* Elizabeth Perez - [Blog](https://brujatech.wordpress.com/2020/02/25/words-letters-as-particles/), [Code](https://editor.p5js.org/blatinegra/sketches/4ZWKtDy0),[Code](https://editor.p5js.org/blatinegra/sketches/pvS69VQr)
+* Elizabeth Perez - [Blog](https://brujatech.wordpress.com/2020/02/25/words-letters-as-particles/), [Code](https://editor.p5js.org/blatinegra/sketches/4ZWKtDy0), [Code](https://editor.p5js.org/blatinegra/sketches/pvS69VQr)
