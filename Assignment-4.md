@@ -26,3 +26,4 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Tündi Szász -- [blog](http://www.tundiszasz.com/itp/category/Nature+of+Code), [code](https://editor.p5js.org/tundiszasz/sketches/E_uD9ETz)
 * Jason Xu -- [blog](https://wp.nyu.edu/jiaxinxu/2020/02/25/week-4-particle-effects/), [code](https://editor.p5js.org/jiaxinxu/sketches/riu0fwKi)
 * Nikhil Kumar -- [blog](https://nikhilkumar.media/blog/2020/2/24/particle-systems-work-in-progress),[code](https://editor.p5js.org/nkumar23/sketches/0ZCDcGUu)
+* Elena Glazkova -- [blog](https://medium.com/@elenaglazkova/nature-of-code-particle-systems-7d8fb7975c22), [original code](https://editor.p5js.org/eglazkova/sketches/C353QiG71), [new code 1](https://editor.p5js.org/eglazkova/sketches/eb8oTaXj), [new code 2](https://editor.p5js.org/eglazkova/sketches/3ArCwha7)
