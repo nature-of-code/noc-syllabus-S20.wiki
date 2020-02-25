@@ -34,3 +34,4 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Abby Lee -- [blog](https://abbylee321.wordpress.com/2020/02/25/nature-of-code-week-4/), [Code](https://editor.p5js.org/abbylee321/sketches/bvOKtMzt)
 * Bora Aydintug -- [blog](https://github.com/aydintugbora/nature_of_code_assignments/wiki/Nature_of_Code_Assignment_4), [code](https://github.com/aydintugbora/nature_of_code_assignments/blob/master/repellent_shatter)
 * Jan Suphitcha -- [blog](http://www.jayspaper.com/blog/2020/2/25/noc-week4-particles), [code](https://editor.p5js.org/Jay_a_n/sketches/CVgXoYi_)
+* Vanessa Chesnut -- [blog] (will post after class), [code] (https://editor.p5js.org/vyc222/sketches/0ZdHP0v-)
