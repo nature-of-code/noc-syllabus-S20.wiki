@@ -29,3 +29,4 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Elena Glazkova -- [blog](https://medium.com/@elenaglazkova/nature-of-code-particle-systems-7d8fb7975c22), [original code](https://editor.p5js.org/eglazkova/sketches/C353QiG71), [new code 1](https://editor.p5js.org/eglazkova/sketches/eb8oTaXj), [new code 2](https://editor.p5js.org/eglazkova/sketches/3ArCwha7)
 * Elizabeth Perez - [Blog](https://brujatech.wordpress.com/2020/02/25/words-letters-as-particles/), [Code](https://editor.p5js.org/blatinegra/sketches/4ZWKtDy0), [Code](https://editor.p5js.org/blatinegra/sketches/pvS69VQr)
 * Siyuan Zan -- [blog](https://www.siyuanzan.com/week-4),[code](https://editor.p5js.org/sz2971/sketches/NQWhNc6e)
+* Ruiqi Wang -- [blog](https://ruiqi.design/NOC4),[code1](https://editor.p5js.org/rw1693/sketches/8ZoHACoV),[code2](https://editor.p5js.org/rw1693/sketches/CUdIqSrT)
