@@ -20,4 +20,5 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Everyone will present in class, plan to show your work in ~5 minutes.
 
 ### Post your work
+* Themis Garcia -- [documentation](https://medium.com/nature-of-code/simulation-project-ac20170139cf), [code](https://editor.p5js.org/themis/sketches/ASw-Vo46)
 * Name -- [documentation](url), [code](url)
