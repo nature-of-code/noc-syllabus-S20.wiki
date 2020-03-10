@@ -30,3 +30,4 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Bora -- [blog](https://github.com/aydintugbora/nature_of_code_assignments/wiki/Nature_of_Code_Assignment_5)
 * Ruiqi -- [code](https://editor.p5js.org/rw1693/sketches/nl6PH1At)
 * Jan -- [code1](https://editor.p5js.org/Jay_a_n/sketches/LZ6xHNRP),[code2](https://editor.p5js.org/Jay_a_n/sketches/DkdMlbr9),[code3](https://editor.p5js.org/Jay_a_n/sketches/x_IDabBJ)
+* Jason -- [code1](https://editor.p5js.org/jiaxinxu/sketches/mXAWUqAW),[blog](https://wp.nyu.edu/jiaxinxu/2020/03/10/week-6-blackhole-simulation/)
