@@ -27,3 +27,4 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Fernando -- [code](https://editor.p5js.org/fernandogregor-io/sketches/t0B3qgV-), [fullscreen](https://editor.p5js.org/fernandogregor-io/present/t0B3qgV-)
 * Elena [blog](https://medium.com/@elenaglazkova/nature-of-code-steering-behaviors-and-simulation-project-c1430076b15b), [code1](https://github.com/eglazkova/NOC_interactive_particles), [code2](https://editor.p5js.org/eglazkova/sketches/LG7Ax69N), [code3](https://editor.p5js.org/eglazkova/sketches/j3w18Rdf)
 * Abby -- [blog](https://abbylee321.wordpress.com/2020/03/10/nature-of-code-steering/), [code](https://editor.p5js.org/abbylee321/sketches/bEQVVvqI)
+* Bora -- [blog](https://github.com/aydintugbora/nature_of_code_assignments/wiki/Nature_of_Code_Assignment_5)
