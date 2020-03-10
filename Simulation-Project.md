@@ -29,4 +29,4 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Abby -- [blog](https://abbylee321.wordpress.com/2020/03/10/nature-of-code-steering/), [code](https://editor.p5js.org/abbylee321/sketches/bEQVVvqI)
 * Bora -- [blog](https://github.com/aydintugbora/nature_of_code_assignments/wiki/Nature_of_Code_Assignment_5)
 * Ruiqi -- [code](https://editor.p5js.org/rw1693/sketches/nl6PH1At)
-* Jan -- [code](https://editor.p5js.org/Jay_a_n/sketches/DkdMlbr9)
+* Jan -- [code1](https://editor.p5js.org/Jay_a_n/sketches/LZ6xHNRP),[code2](https://editor.p5js.org/Jay_a_n/sketches/DkdMlbr9),[code3](https://editor.p5js.org/Jay_a_n/sketches/x_IDabBJ)
