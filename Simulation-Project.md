@@ -21,4 +21,5 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 
 ### Post your work
 * Themis Garcia -- [documentation](https://medium.com/nature-of-code/simulation-project-ac20170139cf), [code](https://editor.p5js.org/themis/sketches/ASw-Vo46)
+* Elizabeth Perez -- [Blog](https://brujatech.wordpress.com/2020/03/09/simulation-project-a-mid-semester-assignment-part-1/), [Code](https://editor.p5js.org/blatinegra/sketches/g-GKW9my), [Code](https://editor.p5js.org/blatinegra/sketches/AZjTsE82)
 * Name -- [documentation](url), [code](url)
