@@ -31,3 +31,4 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Ruiqi -- [code](https://editor.p5js.org/rw1693/sketches/nl6PH1At)
 * Jan -- [code1](https://editor.p5js.org/Jay_a_n/sketches/LZ6xHNRP),[code2](https://editor.p5js.org/Jay_a_n/sketches/DkdMlbr9),[code3](https://editor.p5js.org/Jay_a_n/sketches/x_IDabBJ)
 * Jason -- [code1](https://editor.p5js.org/jiaxinxu/sketches/mXAWUqAW),[blog](https://wp.nyu.edu/jiaxinxu/2020/03/10/week-6-blackhole-simulation/)
+* Siyuan Zan -- [code](https://editor.p5js.org/sz2971/sketches/b9K776Ex),[blog](https://www.siyuanzan.com/week5-week6)
