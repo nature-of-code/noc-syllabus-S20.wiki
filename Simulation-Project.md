@@ -24,7 +24,7 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Elizabeth Perez -- [Blog](https://brujatech.wordpress.com/2020/03/09/simulation-project-a-mid-semester-assignment-part-1/), [Code](https://editor.p5js.org/blatinegra/sketches/g-GKW9my), [Code](https://editor.p5js.org/blatinegra/sketches/AZjTsE82)
 * Nikhil -- [code](https://editor.p5js.org/nkumar23/sketches/iG0F-yfi)
 * Christina -- [blog](http://www.cdacanay.com/itp-blog/2020/3/8/xci84hxn01tzjrzgtjhutthdd2bz7g), [code](https://editor.p5js.org/cdacanay/sketches/rrRFuvb2), [fullscreen](https://editor.p5js.org/cdacanay/present/rrRFuvb2)
-* Fernando -- [code](https://editor.p5js.org/fernandogregor-io/sketches/t0B3qgV-), [fullscreen](https://editor.p5js.org/fernandogregor-io/present/t0B3qgV-)
+* Fernando -- [blog](https://fernandogregor.io/2020/03/24/nature-of-code-simulation-project/),[code](https://editor.p5js.org/fernandogregor-io/sketches/t0B3qgV-), [fullscreen](https://editor.p5js.org/fernandogregor-io/present/t0B3qgV-)
 * Elena [blog](https://medium.com/@elenaglazkova/nature-of-code-steering-behaviors-and-simulation-project-c1430076b15b), [code1](https://github.com/eglazkova/NOC_interactive_particles), [code2](https://editor.p5js.org/eglazkova/sketches/LG7Ax69N), [code3](https://editor.p5js.org/eglazkova/sketches/j3w18Rdf)
 * Abby -- [blog](https://abbylee321.wordpress.com/2020/03/10/nature-of-code-steering/), [code](https://editor.p5js.org/abbylee321/sketches/bEQVVvqI)
 * Bora -- [blog](https://github.com/aydintugbora/nature_of_code_assignments/wiki/Nature_of_Code_Assignment_5)
