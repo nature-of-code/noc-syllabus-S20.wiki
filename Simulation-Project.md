@@ -32,4 +32,4 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Jan -- [blog](http://www.jayspaper.com/blog/2020/3/10/noc-week6-stimulation-project),[code1](https://editor.p5js.org/Jay_a_n/sketches/LZ6xHNRP),[code2](https://editor.p5js.org/Jay_a_n/sketches/DkdMlbr9),[code3](https://editor.p5js.org/Jay_a_n/sketches/x_IDabBJ)
 * Jason -- [code1](https://editor.p5js.org/jiaxinxu/sketches/mXAWUqAW),[blog](https://wp.nyu.edu/jiaxinxu/2020/03/10/week-6-blackhole-simulation/)
 * Siyuan Zan -- [code](https://editor.p5js.org/sz2971/sketches/b9K776Ex),[blog](https://www.siyuanzan.com/week5-week6)
-* Tündi Szász -- [code](https://editor.p5js.org/tundiszasz/sketches/MvkzsObn),[blog](https://editor.p5js.org/tundiszasz/sketches/5XpqOUUN)
+* Tündi Szász -- [code](https://editor.p5js.org/tundiszasz/sketches/5XpqOUUN),[blog](http://www.tundiszasz.com/itp/category/Nature+of+Code)
