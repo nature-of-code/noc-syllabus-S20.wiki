@@ -32,5 +32,5 @@ Create your own simulation with a genetic algorithm. This is probably too ambiti
 ### Questions
 * add any questions here
 
-### Post your work
+### Post your work by Monday, March 30 at 12pm
 * Name -- [blog](blog url), [code](code url -- if applicable!)
