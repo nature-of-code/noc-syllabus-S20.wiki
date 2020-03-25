@@ -8,7 +8,7 @@ Describe a problem and approach to "solving" it with a Genetic Algorithm. [Here 
 
 ### Option 2: Tweak Examples
 
-Play with the parameters of [any of the examples provided in the Genetic Algorithm notes](https://github.com/nature-of-code/noc-syllabus-S20/blob/source/week08-genetic-algorithm/README.md#web-editor-examples). Try changing the following:
+Play with the parameters of [any of the examples provided in the Genetic Algorithm notes](https://github.com/nature-of-code/noc-syllabus-S20/blob/source/week08-genetic-algorithm/README.md#web-editor-examples). Try changing any of following:
 
 * Population Size
 * Mutation Rate
@@ -16,7 +16,7 @@ Play with the parameters of [any of the examples provided in the Genetic Algorit
 * Crossover method
 * Mutation method
 
-How do each of the above parameters change the behavior / outcome of the example? Document your results in a blog post.
+How do each of the above parameters alter the behavior / outcome of the example? Document your results.
 
 ### Option 3: Create Your Own
 
