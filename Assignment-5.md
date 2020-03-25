@@ -4,11 +4,11 @@ The purpose of the assignment this week is to explore the idea of genetic algori
 
 ### Option 1: Genetic Algorithm Design Exercise
 
-Describe a problem and approach to "solving" it with a Genetic Algorithm. [Here is a template](https://github.com/nature-of-code/noc-syllabus-S20/blob/master/week08-genetic-algorithm/ga_design.md) you can use. Document your idea in a blog post and link below.
+Describe a problem and approach to "solving" it with a Genetic Algorithm. [Here is a template](https://github.com/nature-of-code/noc-syllabus-S20/blob/source/week08-genetic-algorithm/ga_design.md) you can use. Document your idea in a blog post and link below.
 
 ### Option 2: Tweak Examples
 
-Play with the parameters of [any of the examples provided in the Genetic Algorithm notes](https://github.com/nature-of-code/noc-syllabus-S20/blob/master/week08-genetic-algorithm/README.md). Try changing the following:
+Play with the parameters of [any of the examples provided in the Genetic Algorithm notes](https://github.com/nature-of-code/noc-syllabus-S20/blob/source/week08-genetic-algorithm/README.md#web-editor-examples). Try changing the following:
 
 * Population Size
 * Mutation Rate
@@ -16,15 +16,14 @@ Play with the parameters of [any of the examples provided in the Genetic Algorit
 * Crossover method
 * Mutation method
 
-How do each of the above parameters change the behavior / outcome of the example. Document your results in a blog post.
+How do each of the above parameters change the behavior / outcome of the example? Document your results in a blog post.
 
 ### Option 3: Create Your Own
 
 Create your own simulation with a genetic algorithm. This is probably too ambitious for a one week assignment, but it could be a step along the way to a final project. Here are some ideas:
-
 * Using the Shakespeare monkey example, try evolving a sequence of something other than characters -- geometry, musical notes, pixels, etc.
-* Using the "evolving faces" example, create your own "interactive selection" project. In addition to visual design, consider evolving sound — for example, a short sequence of tones. Can you devise a strategy, such as a networked web application or physical sensor system, to acquire ratings from multiple users over time?
-* In [Jer Thorp’s original Smart Rockets](http://www.blprnt.com/smartrockets/) each rocket only gets five thrusters (of any direction and strength) that follow a firing sequence (of arbitrary length). Jer’s simulation also gives the rockets a finite amount of fuel. Try adding these elements or other variations of the "rocket technology".
+* Using the ["evolving faces" example](http://editor.p5js.org/natureofcode/sketches/SyCZs6m_e), create your own "interactive selection" project. In addition to visual design, consider evolving sound — a short sequence of tones?
+* In [Jer Thorp’s original Smart Rockets](http://www.blprnt.com/smartrockets/) each rocket only gets five thrusters (of any direction and strength) that follow a firing sequence (of arbitrary length). Jer’s simulation also gives the rockets a finite amount of fuel. Try adding these elements or other variations to my [Smart Rockets example](https://editor.p5js.org/natureofcode/sketches/H1Z_9pX_x), [smart rockets video tutorial](https://youtu.be/bGz7mv2vD6g).
 
 ### Directions
 * Document your work on the web and link to it below.  
