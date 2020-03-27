@@ -23,7 +23,7 @@
 * [AV's WebGL Particle System](http://avseoul.net/webgl_particle_system_001/) (NOC 2015)
 
 ## Physics Libraries
-* [Blah blah blobby by Marcela Godoy, Eunyoung Kang NOC 2012](http://godoymarcela.com/blah-blah-blobby#&panel1-1)
+* [Blah blah blobby by Marcela Godoy, Eunyoung Kang NOC 2012](http://www.godoymarcela.com/itp/noc-final-project)
 * [Jellies by Cedric Kieffer and Ricardo Sanchez](https://vimeo.com/9090403)
 * [Up by Ji Hyun Lee](http://itp.nyu.edu/~jhl589/myblog/portfolio/up/)
 * [NeoGeo Marina Zurkow Daniel Shiffman](https://vimeo.com/37383446)
