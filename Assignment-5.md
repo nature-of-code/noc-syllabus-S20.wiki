@@ -35,3 +35,4 @@ Create your own simulation with a genetic algorithm. This is probably too ambiti
 ### Post your work by Monday, March 30 at 12pm
 * Name -- [blog](blog url), [code](code url -- if applicable!)
 * Elena --[blog, code inside](https://medium.com/@elenaglazkova/nature-of-code-genetic-algorithms-and-moving-towards-the-final-2d729d073569)
+* Nikhil -- [blog](https://nikhilkumar.media/blog/2020/3/30/genetic-evolution-simulations-and-athletic-performance)
