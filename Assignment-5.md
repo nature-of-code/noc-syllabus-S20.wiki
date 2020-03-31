@@ -42,3 +42,4 @@ Create your own simulation with a genetic algorithm. This is probably too ambiti
 * Themis -- [blog](https://medium.com/nature-of-code/genetic-algorithms-7de3ccc8f5db), [code](https://editor.p5js.org/themis/sketches/jqKBj9hMd)
 * Tündi Szász -- [blog](http://www.tundiszasz.com/itp/category/Nature+of+Code)
 * Siyuan Zan -- [blog](https://www.siyuanzan.com/week8)
+* Ruixuan Li -- [blog](https://ruixuandoc.animaapp.io/thenatureofcode)
