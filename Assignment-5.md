@@ -43,3 +43,4 @@ Create your own simulation with a genetic algorithm. This is probably too ambiti
 * Tündi Szász -- [blog](http://www.tundiszasz.com/itp/category/Nature+of+Code)
 * Siyuan Zan -- [blog](https://www.siyuanzan.com/week8)
 * Ruixuan Li -- [blog](https://ruixuandoc.animaapp.io/thenatureofcode)
+* Jason Xu -- [blog](https://wp.nyu.edu/jiaxinxu/?p=572&preview=true)
