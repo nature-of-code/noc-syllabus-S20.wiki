@@ -36,3 +36,4 @@ Create your own simulation with a genetic algorithm. This is probably too ambiti
 * Name -- [blog](blog url), [code](code url -- if applicable!)
 * Elena --[blog, code inside](https://medium.com/@elenaglazkova/nature-of-code-genetic-algorithms-and-moving-towards-the-final-2d729d073569)
 * Nikhil -- [blog](https://nikhilkumar.media/blog/2020/3/30/genetic-evolution-simulations-and-athletic-performance)
+* Abby -- [blog](https://abbylee321.wordpress.com/2020/03/31/genetic-algorithms/) 
