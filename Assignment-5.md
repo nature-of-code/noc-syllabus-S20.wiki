@@ -1,5 +1,7 @@
 ## Genetic Algorithms!
 
+Review the [google doc notes for this week](https://docs.google.com/document/d/1RqU9LGIWNjnfROiOiwWvDvfn1FLP0NOy1Z9REFRUHc8/edit#)
+
 The purpose of the assignment this week is to explore the idea of genetic algorithms and have a discussion about scenarios and possibilities at the start of class next week. You could choose one of the following three options (or design your own assignment!)
 
 ### Option 1: Genetic Algorithm Design Exercise
