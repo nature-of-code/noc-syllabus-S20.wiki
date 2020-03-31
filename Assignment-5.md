@@ -40,4 +40,4 @@ Create your own simulation with a genetic algorithm. This is probably too ambiti
 * Nikhil -- [blog](https://nikhilkumar.media/blog/2020/3/30/genetic-evolution-simulations-and-athletic-performance)
 * Abby -- [blog](https://abbylee321.wordpress.com/2020/03/31/genetic-algorithms/) 
 * Themis -- [blog](https://medium.com/nature-of-code/genetic-algorithms-7de3ccc8f5db), [code](https://editor.p5js.org/themis/sketches/jqKBj9hMd)
-* Abby -- [blog](http://www.tundiszasz.com/itp/category/Nature+of+Code)
+* Tündi Szász -- [blog](http://www.tundiszasz.com/itp/category/Nature+of+Code)
