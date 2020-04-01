@@ -5,6 +5,7 @@
 * [Assignment 4](Assignment-4)
 * [Simulation Project](Simulation-Project)
 * [Assignment 5](Assignment-5)
+* [Assignment 6](Assignment-6)
 
 ## Other
 * [Web Editor Example Links](Web-Editor-Examples)
