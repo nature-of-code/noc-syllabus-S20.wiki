@@ -7,6 +7,11 @@
 2. Try training your own model using Google's [Teachable Machine](https://teachablemachine.withgoogle.com/). You can follow [these Teachable Machine video tutorials](https://thecodingtrain.com/TeachableMachine/index.html) if it's helpful. If you are feeling ambitious you can also [load your model into a p5.js sketch](https://editor.p5js.org/codingtrain/sketches/PoZXqbu4v). 
 
 ### Directions
-* Document your machine learning system in a blog post and reflect on the process of training a model with Teachable Machine. Link below
+* Document your machine learning system in a blog post and reflect on the process of training a model with Teachable Machine. Link to your post below.
+* Add any questions below.
+
+### Questions
+* add any questions here
 
 ### Post your work by Monday, April 6 at 12pm
+* Name -- [blog](blog url), [code](code url -- if applicable!)
