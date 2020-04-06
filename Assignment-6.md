@@ -14,4 +14,4 @@
 * add any questions here
 
 ### Post your work by Monday, April 6 at 12pm
-* Name -- [blog](blog url), [code](code url -- if applicable!)
+* Abby -- [Blog](https://abbylee321.wordpress.com/2020/04/06/neural-networks-and-teachable-machine/)
