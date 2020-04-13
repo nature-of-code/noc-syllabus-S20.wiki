@@ -46,3 +46,4 @@ Create your own simulation with a genetic algorithm. This is probably too ambiti
 * Jason Xu -- [blog](https://wp.nyu.edu/jiaxinxu/?p=572&preview=true)
 * Elizabeth -- [blog](https://brujatech.wordpress.com/2020/04/05/generic-algorithms-parents-edition/)
 * Bora -- [blog](https://github.com/aydintugbora/nature_of_code_assignments/wiki/Nature_of_Code_Assignment_5_GA)
+* Christina -- [blog](http://www.cdacanay.com/itp-blog)
