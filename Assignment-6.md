@@ -16,4 +16,4 @@
 ### Post your links
 * Abby -- [Blog](https://abbylee321.wordpress.com/2020/04/06/neural-networks-and-teachable-machine/)
 * Themis -- [Blog](https://medium.com/nature-of-code/noc-assignment-6-8c02b8f750e5), [Code](https://editor.p5js.org/themis/sketches/dFctEUoBk)
-* Themis -- [Code](https://editor.p5js.org/sirhcnep/sketches/YFeNL6CFT)
+* Ruixuan -- [Code](https://editor.p5js.org/sirhcnep/sketches/YFeNL6CFT)
