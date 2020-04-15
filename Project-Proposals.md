@@ -49,7 +49,7 @@ You will receive a Zoom calendar invite for your session. If you would like to j
 4. name, [project name](project url)
 
 #### Thursday April 23 10:30am - 11:45am
-1. name, [project name](project url)
+1. Tundi Szasz, [Final Project](https://www.tundiszasz.com/itp/category/Nature+of+Code)
 2. name, [project name](project url)
 3. name, [project name](project url)
 4. name, [project name](project url)
