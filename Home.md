@@ -6,6 +6,7 @@
 * [Simulation Project](Simulation-Project)
 * [Assignment 5](Assignment-5)
 * [Assignment 6](Assignment-6)
+* [Final Project Proposals](https://github.com/nature-of-code/noc-syllabus-S20/wiki/Project-Proposals/)
 
 ## Other
 * [Web Editor Example Links](Web-Editor-Examples)
