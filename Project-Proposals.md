@@ -28,27 +28,27 @@ Plan to present your idea in ~5-10 minutes leaving about 5 minutes for discussio
 
 ### Sign Up for a session below!
 
-You will receive a Zoom calendar invite for your session. If you would like to join multiple sessions to provide feedback on projects or listen to additional presentations, please let me know!
+You will receive a Zoom calendar invite for your session. If you would like to join multiple sessions to provide feedback on projects or listen to additional presentations, please let me know! If none of the times work for you, please let me know I will add additional sessions and office hours as needed.
 
-* Tuesday April 21 9am - 10am
+#### Tuesday April 21 9am - 10am
 1. name, [project name](project url)
 2. name, [project name](project url)
 3. name, [project name](project url)
 4. name, [project name](project url)
 
-* Tuesday April 21 10:30am - 11:30am
+#### Tuesday April 21 10:30am - 11:30am
 1. name, [project name](project url)
 2. name, [project name](project url)
 3. name, [project name](project url)
 4. name, [project name](project url)
 
-* Thursday April 23 9am - 10am
+#### Thursday April 23 9am - 10am
 1. name, [project name](project url)
 2. name, [project name](project url)
 3. name, [project name](project url)
 4. name, [project name](project url)
 
-* Thursday April 23 10:30am - 11:45am
+#### Thursday April 23 10:30am - 11:45am
 1. name, [project name](project url)
 2. name, [project name](project url)
 3. name, [project name](project url)
