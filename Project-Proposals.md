@@ -37,7 +37,7 @@ You will receive a Zoom calendar invite for your session. If you would like to j
 4. name, [project name](project url)
 
 #### Tuesday April 21 10:30am - 11:30am
-1. name, [project name](project url)
+1. Nikhil, [Dream Weaver](project url)
 2. name, [project name](project url)
 3. name, [project name](project url)
 4. name, [project name](project url)
