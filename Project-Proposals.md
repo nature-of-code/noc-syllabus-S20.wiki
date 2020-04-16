@@ -43,7 +43,7 @@ You will receive a Zoom calendar invite for your session. If you would like to j
 4. name, [project name](project url)
 
 #### Thursday April 23 9am - 10am
-1. name, [project name](project url)
+1. Elena, [Final, more details to come](project url)
 2. name, [project name](project url)
 3. name, [project name](project url)
 4. name, [project name](project url)
