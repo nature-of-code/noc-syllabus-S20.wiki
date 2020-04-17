@@ -40,7 +40,7 @@ You will receive a Zoom calendar invite for your session. If you would like to j
 1. Nikhil, [Dream Weaver](project url)
 2. Christina, [Final](project url)
 3. Themis, [Final](project url)
-4. name, [project name](project url)
+4. Fernando, [project name](project url)
 
 #### Thursday April 23 9am - 10am
 1. Elena, [Final, more details to come](project url)
