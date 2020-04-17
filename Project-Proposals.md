@@ -39,7 +39,7 @@ You will receive a Zoom calendar invite for your session. If you would like to j
 #### Tuesday April 21 10:30am - 11:30am
 1. Nikhil, [Dream Weaver](project url)
 2. Christina, [Final](project url)
-3. name, [project name](project url)
+3. Themis, [Final](project url)
 4. name, [project name](project url)
 
 #### Thursday April 23 9am - 10am
