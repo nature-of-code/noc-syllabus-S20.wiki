@@ -1,5 +1,5 @@
 ## Final Project Proposals
-Your final project is a two week assignment to be completed in two stages (proposal and implementation). Proposals discussions will be in small groups remotely (sign up below). Final project presentations will be remotely held on May 5th at the usual class tie.
+Your final project is a two week assignment to be completed in two stages (proposal and implementation). Proposals discussions will be in small groups remotely (sign up below). Final project presentations will be remotely held on May 5th at the usual class time.
 
 The final project should be a creative project that builds off or is inspired by the concepts we've covered this semester. You should feel free to think non-traditionally, projects do not need to be screen-based and there is no requirement to use a particular aspect of JavaScript or programming.  
 
@@ -46,7 +46,7 @@ You will receive a Zoom calendar invite for your session. If you would like to j
 1. Elena, [Final, more details to come](project url)
 2. Elizabeth, [project name](project url)
 3. Abby, [project name](project url)
-4. name, [project name](project url)
+4. Vanessa, [project name](project url)
 
 #### Thursday April 23 10:30am - 11:45am
 1. Tundi Szasz, [Final Project](https://www.tundiszasz.com/itp/category/Nature+of+Code)
