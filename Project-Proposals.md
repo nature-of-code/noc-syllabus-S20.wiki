@@ -32,7 +32,7 @@ You will receive a Zoom calendar invite for your session. If you would like to j
 
 #### Tuesday April 21 9am - 10am
 1. Bora, [eeg-trees](project url)
-2. name, [project name](project url)
+2. Jason Xu, [project name](project url)
 3. name, [project name](project url)
 4. name, [project name](project url)
 
