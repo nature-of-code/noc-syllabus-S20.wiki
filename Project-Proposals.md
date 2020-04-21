@@ -56,3 +56,8 @@ You will receive a Zoom calendar invite for your session. If you would like to j
 4. Ruixuan Li, [project name](project url)
 5. Ruiqi Wang, [project name](project url)
 
+## Guidelines for Proposal Feedback
+* Is the idea clear? Is there a clearly stated goal? What do you understand / not understand?
+* What about scope? Can it be done in such a short period of time under current circumstances?
+* Suggestions for relevant tutorials, examples, or other resources?
+
