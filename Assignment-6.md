@@ -18,3 +18,4 @@
 * Themis -- [Blog](https://medium.com/nature-of-code/noc-assignment-6-8c02b8f750e5), [Code](https://editor.p5js.org/themis/sketches/dFctEUoBk)
 * Fernando -- [Blog](https://fernandogregor.io/2020/04/17/nature-of-code-neural-networks/), [Code](https://editor.p5js.org/fernandogregor-io/sketches/4BpHVK0rM)
 * Elizabeth -- [Blog](https://brujatech.wordpress.com/2020/04/20/neural-networks-teachable-machine/)
+* Tündi -- [Blog](https://www.tundiszasz.com/itp/category/Nature+of+Code)
