@@ -47,6 +47,7 @@ You will receive a Zoom calendar invite for your session. If you would like to j
 2. Elizabeth, [project name](project url)
 3. Abby, [project name](project url)
 4. Vanessa, [project name](project url)
+5. Siyuan,[project name](project url)
 
 #### Thursday April 23 10:30am - 11:45am
 1. Tundi Szasz, [Final Project](https://www.tundiszasz.com/itp/category/Nature+of+Code)
