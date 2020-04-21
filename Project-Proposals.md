@@ -53,5 +53,5 @@ You will receive a Zoom calendar invite for your session. If you would like to j
 2. Kevin Lee, [project name](project url)
 3. Zach Kobrinsky, [project name](project url)
 4. Ruixuan Li, [project name](project url)
-5. name, [project name](project url)
+5. Ruiqi Wang, [project name](project url)
 
