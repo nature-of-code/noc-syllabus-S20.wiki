@@ -40,7 +40,7 @@ You will receive a Zoom calendar invite for your session. If you would like to j
 1. Nikhil, [Dream Weaver](project url)
 2. Christina, [Final](project url)
 3. Themis, [Simulation Project with Neuro-Evolution](https://medium.com/nature-of-code/proposal-for-final-project-f1041a19437c)
-4. Fernando, [project name](project url)
+4. Fernando, [the fire bird online performance](https://docs.google.com/presentation/d/1vmqGZ4XXTbUeSkRxfERL-327xWEVXkXbGyCyV3eib1g/edit?usp=sharing)
 
 #### Thursday April 23 9am - 10am
 1. Elena, [Final, more details to come](project url)
