@@ -52,6 +52,6 @@ You will receive a Zoom calendar invite for your session. If you would like to j
 1. Tundi Szasz, [Final Project](https://www.tundiszasz.com/itp/category/Nature+of+Code)
 2. Kevin Lee, [project name](project url)
 3. Zach Kobrinsky, [project name](project url)
-4. name, [project name](project url)
+4. Ruixuan Li, [project name](project url)
 5. name, [project name](project url)
 
