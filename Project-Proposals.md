@@ -52,9 +52,8 @@ You will receive a Zoom calendar invite for your session. If you would like to j
 #### Thursday April 23 10:30am - 11:45am
 1. Tundi Szasz, [Final Project](https://www.tundiszasz.com/itp/category/Nature+of+Code)
 2. Kevin Lee, [project name](project url)
-3. Zach Kobrinsky, [project name](project url)
-4. Ruixuan Li, [project name](project url)
-5. Ruiqi Wang, [project name](project url)
+3. Ruixuan Li, [project name](project url)
+4. Ruiqi Wang, [project name](project url)
 
 ## Guidelines for Proposal Feedback
 * Is the idea clear? Is there a clearly stated goal? What do you understand / not understand?
