@@ -42,7 +42,7 @@ You will receive a Zoom calendar invite for your session. If you would like to j
 3. Themis, [Simulation Project with Neuro-Evolution](https://medium.com/nature-of-code/proposal-for-final-project-f1041a19437c)
 4. Fernando, [the fire bird online performance](https://docs.google.com/presentation/d/1vmqGZ4XXTbUeSkRxfERL-327xWEVXkXbGyCyV3eib1g/edit?usp=sharing)
 
-#### Thursday April 23 9am - 10am
+#### Thursday April 23 9am - 10:15am
 1. Elena, [Final, more details to come](project url)
 2. Elizabeth, [Final Project Proposal](https://brujatech.wordpress.com/2020/04/21/final-proposal-can-we-gamify-simulation/)
 3. Abby, [project name](project url)
