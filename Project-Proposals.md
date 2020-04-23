@@ -51,7 +51,7 @@ You will receive a Zoom calendar invite for your session. If you would like to j
 
 #### Thursday April 23 10:30am - 11:30am
 1. Tundi Szasz, [Final Project](https://www.tundiszasz.com/itp/category/Nature+of+Code)
-2. Kevin Lee, [project name](project url)
+2. Kevin Lee, [PHYSARUM](https://www.wawastudio.design/computational-media/2020/4/23/final-proposal)
 3. Ruixuan Li, [project name](project url)
 4. Ruiqi Wang, [project name](project url)
 
