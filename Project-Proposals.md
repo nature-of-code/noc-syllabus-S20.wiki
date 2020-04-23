@@ -59,4 +59,5 @@ You will receive a Zoom calendar invite for your session. If you would like to j
 * Is the idea clear? Is there a clearly stated goal? What do you understand / not understand?
 * What about scope? Can it be done in such a short period of time under current circumstances?
 * Suggestions for relevant tutorials, examples, or other resources?
+* Are there ways this project can be "remote" user tested? What questions would you want to ask?
 
