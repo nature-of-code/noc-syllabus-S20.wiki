@@ -46,7 +46,7 @@ You will receive a Zoom calendar invite for your session. If you would like to j
 1. Elena, [Final, more details to come](project url)
 2. Elizabeth, [Final Project Proposal](https://brujatech.wordpress.com/2020/04/21/final-proposal-can-we-gamify-simulation/)
 3. Abby, [project name](project url)
-4. Vanessa, [project name](project url)
+4. Vanessa, [My Habit Collection](https://medium.com/itp-blog/final-project-proposal-7c13530bb1ca)
 5. Siyuan,[project name](project url)
 
 #### Thursday April 23 10:30am - 11:30am
