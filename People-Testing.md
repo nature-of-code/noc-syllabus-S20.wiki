@@ -1,4 +1,4 @@
-## Final Project Testing
+## Instructions
 
 This week's Nature of Code work will consist of two elements:
 
