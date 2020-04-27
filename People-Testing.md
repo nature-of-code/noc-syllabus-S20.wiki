@@ -1,0 +1,27 @@
+## Final Project Testing
+
+This week's Nature of Code work will consist of two elements:
+
+1. Individual Meetings (sign up via google calendar shared on the class email list)
+2. Asynchronous Project Testing.
+
+For the project testing, please share a URL (or several URLs) for other students to navigate to and experience. This can be images to view, a p5.js sketch to interact with, sound file(s) to listen to, video(s) to watch, or a blog post with a short in progress write-up. It's ok for you to share this with no explanation! The core idea is to get unfiltered "first impressions" that draw out what is clear/unclear about your work and what range of emotions or other reactions it inspires.
+
+I have created a generic google form for feedback, but if you have some specific questions you'd like to ask about your project you can create your own form and link to that as well below.
+
+## Feedback Form
+* ***https://forms.gle/dYVvoZDMV3p6mEcn8***
+
+
+## Testing URLs
+
+*When you add your URL below, please post in Discord or email me! I will assign each project 4 students for feedback. But you are all welcome to review all of them of course!*
+
+**Try to post your URL by this Wednesday, April 29.** Don't worry about anything finished or polished. Getting feedback on something is better than waiting too long and not getting feedback!
+
+* name -- [Project Title](project url)
+* Daniel Shiffman - [Colorful Attraction](https://editor.p5js.org/codingtrain/full/5MzQ7PX-Q)
+
+
+
+
