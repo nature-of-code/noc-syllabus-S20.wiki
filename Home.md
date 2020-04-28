@@ -7,7 +7,7 @@
 * [Assignment 5](Assignment-5)
 * [Assignment 6](Assignment-6)
 * [Final Project Proposals](Project-Proposals)
-* [User Testing](User-Testing)
+* [People Testing](People-Testing)
 
 ## Other
 * [Web Editor Example Links](Web-Editor-Examples)
