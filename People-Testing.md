@@ -22,6 +22,7 @@ I have created a generic google form for feedback, but if you have some specific
 * name -- [Project Title](project url)
 * Daniel Shiffman - [Colorful Attraction](https://editor.p5js.org/codingtrain/full/5MzQ7PX-Q)
 * Christina Dacanay - [Absent Gardener Prototype](https://www.figma.com/proto/bJeLfedG8qUAIls40RwDMa/Absent-Gardener-Playtest?node-id=2%3A3&viewport=438%2C-12%2C0.5&scaling=min-zoom), [Flower Generation Example](https://editor.p5js.org/cdacanay/sketches/5aVqPebEu), blog post incoming!
+* name -- [Physarum](https://www.wawastudio.design/computational-media/2020/4/23/final-proposal)
 
 
 
