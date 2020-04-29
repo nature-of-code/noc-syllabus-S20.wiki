@@ -25,6 +25,7 @@ I have created a generic google form for feedback, but if you have some specific
 * Kevin Lee -- [Physarum](https://www.wawastudio.design/computational-media/2020/4/23/final-proposal)
 * Themis Garcia - [Untitled](https://medium.com/nature-of-code/final-project-update-2-eaaf31df8182)
 * Abby Lee --[Flower Generation](https://abbylee321-algorithmicflowers.glitch.me/)
+* Elena Glazkova --[Eco-game, a blog post](https://medium.com/@elenaglazkova/nature-of-code-developing-idea-for-final-and-user-research-5dc07c37408a)
 
 
 
