@@ -26,7 +26,7 @@ I have created a generic google form for feedback, but if you have some specific
 * Themis Garcia - [Untitled](https://medium.com/nature-of-code/final-project-update-2-eaaf31df8182)
 * Abby Lee --[Flower Generation](https://abbylee321-algorithmicflowers.glitch.me/)
 * Elena Glazkova --[Eco-game, blog post](https://medium.com/@elenaglazkova/nature-of-code-developing-idea-for-final-and-user-research-5dc07c37408a)
-* Fernando Gregorio --[Proposal](https://docs.google.com/presentation/d/1vmqGZ4XXTbUeSkRxfERL-327xWEVXkXbGyCyV3eib1g/edit?usp=sharing), [Video] (https://drive.google.com/file/d/17q6OQGwyEdVUq1D1lA7z-oo_5VY5fjOS/view?usp=sharing), Code (https://editor.p5js.org/fernandogregor-io/sketches/BYla8vnC5)
+* Fernando Gregorio --[Proposal](https://docs.google.com/presentation/d/1vmqGZ4XXTbUeSkRxfERL-327xWEVXkXbGyCyV3eib1g/edit?usp=sharing), [Video](https://drive.google.com/file/d/17q6OQGwyEdVUq1D1lA7z-oo_5VY5fjOS/view?usp=sharing), [Code](https://editor.p5js.org/fernandogregor-io/sketches/BYla8vnC5)
 
 
 
