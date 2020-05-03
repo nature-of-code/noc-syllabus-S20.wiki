@@ -8,6 +8,7 @@
 * [Assignment 6](Assignment-6)
 * [Final Project Proposals](Project-Proposals)
 * [People Testing](People-Testing)
+* [Final Project Documentation](Project-Documentation)
 
 ## Other
 * [Web Editor Example Links](Web-Editor-Examples)
