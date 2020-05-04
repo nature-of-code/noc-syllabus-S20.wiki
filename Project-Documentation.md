@@ -15,3 +15,4 @@ It's up to you to figure out how to best document your project, here are some lo
 
 ## Final Project Documentation Links
 * Name -- [documentation](documentation url)
+* Kevin Lee -- [Physarum Polycephalum](https://www.wawastudio.design/computational-media/2020/5/3/physarum-polycephalum-pt2)
