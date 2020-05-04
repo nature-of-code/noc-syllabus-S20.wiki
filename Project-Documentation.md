@@ -1,8 +1,6 @@
 ## Presentation and Documentation
 
-Final project presentations are **Tuesday, May 5th**. In class presentations will be approximately 5 minutes each.
-
-Please post your final project documentation to a web page (blog post is fine) and link next to your name below. You can take as much time as you need to finish this, ideally by May 15th?
+Final project presentations are TBD, I will let you know via email when I have scheduled a time. To complete the course, please post your final project documentation to a web page (blog post is fine) and link next to your name below. The deadline is Monday, May 12th, however, if you need more time, I am glad to extend into next week.
 
 It's up to you to figure out how to best document your project, here are some loose guidelines if you aren't sure what to include.
 * Title
@@ -15,5 +13,5 @@ It's up to you to figure out how to best document your project, here are some lo
 * Code references: What examples, tutorials, references did you use to create the project? (You must cite the source of any code you use in code comments with the exception of examples specifically provided by The Nature of Code book. Please note the following additional expectations and guidelines at the bottom of this page.)
 * Next steps: If you had more time to work on this, what would you do next?
 
-## Presentation Order / Final Project Documentation Links
+## Final Project Documentation Links
 * Name -- [documentation](documentation url)
