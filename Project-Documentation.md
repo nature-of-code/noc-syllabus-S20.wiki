@@ -16,3 +16,4 @@ It's up to you to figure out how to best document your project, here are some lo
 ## Final Project Documentation Links
 * Name -- [documentation](documentation url)
 * Kevin Lee -- [Physarum Polycephalum](https://www.wawastudio.design/computational-media/2020/5/3/physarum-polycephalum-pt2)
+* Themis Garcia [Balance of Forces](https://medium.com/nature-of-code/balance-of-forces-final-project-c8111c65c76c?source=friends_link&sk=ba423da19ea869efceef5ac5ff207cd9)
