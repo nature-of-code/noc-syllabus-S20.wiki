@@ -25,3 +25,4 @@ It's up to you to figure out how to best document your project, here are some lo
 * Ruixuan Li -- [Tracking Treasure](https://ruixuandoc.animaapp.io/allmapslie)
 * Jason Xu -- [Car Game](https://wp.nyu.edu/jiaxinxu/2020/05/15/noc-final-a-car-racing-game-using-your-nose-to-control/)
 * Nikhil Kumar -- [Tearable Dream](https://nikhilkumar.media/blog/2020/5/15/cdo9kt1opnr0vnqg4smehf4whoeyaz)
+* Abby Lee -- [Intergalactic Garden](https://abbylee321.wordpress.com/2020/05/15/intergalactic-garden/)
