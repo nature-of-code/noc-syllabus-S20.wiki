@@ -15,7 +15,7 @@ It's up to you to figure out how to best document your project, here are some lo
 
 ## Final Project Documentation Links
 * Name -- [documentation](documentation url)
-* Kevin Lee -- [Physarum Polycephalum](https://www.wawastudio.design/computational-media/2020/5/3/physarum-polycephalum-pt2)
+* Kevin Lee -- [Physarum Polycephalum](https://www.wawastudio.design/new-page-1)
 * Themis Garcia -- [Balance of Forces](https://medium.com/nature-of-code/balance-of-forces-final-project-c8111c65c76c?source=friends_link&sk=ba423da19ea869efceef5ac5ff207cd9)
 * Siyuan Zan -- [Final](https://www.siyuanzan.com/final-proposal-1)
 * Christina Dacanay -- [documentation](https://github.com/c-dacanay/absent-gardener), [the absent gardener](https://c-dacanay-absent-gardener.glitch.me/)
