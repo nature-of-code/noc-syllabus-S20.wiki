@@ -27,4 +27,5 @@ It's up to you to figure out how to best document your project, here are some lo
 * Nikhil Kumar -- [Tearable Dream](https://nikhilkumar.media/blog/2020/5/15/cdo9kt1opnr0vnqg4smehf4whoeyaz)
 * Abby Lee -- [Intergalactic Garden](https://abbylee321.wordpress.com/2020/05/15/intergalactic-garden/)
 * Fernando Gregório -- [The web Firebird](https://fernandogregor.io/2020/05/16/the-web-firebird/)
+* Elizabeth Perez -- [Away from me, Away from us](https://brujatech.wordpress.com/2020/04/21/final-proposal-can-we-gamify-simulation/)
 
