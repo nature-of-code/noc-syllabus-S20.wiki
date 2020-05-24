@@ -30,4 +30,4 @@ It's up to you to figure out how to best document your project, here are some lo
 * Elizabeth Perez -- [Away from me, Away from us](https://brujatech.wordpress.com/2020/04/21/final-proposal-can-we-gamify-simulation/)
 * Jan Suphitcha -- [Happy Accident](http://www.jayspaper.com/blog/2020/5/14/noc-final-project-proposal)
 * Vanessa Chesnut -- [Daily Habits] (https://medium.com/itp-blog/final-project-e181208137fd)
-* Ruiqi Wang -- [Portal Game](https://ruiqi.design/nocfinal) [code](https://editor.p5js.org/rw1693/sketches/7O7RRu6m2)
+* Ruiqi Wang -- [Portal Game](https://ruiqi.design/nocfinal) , [code](https://editor.p5js.org/rw1693/sketches/7O7RRu6m2)
